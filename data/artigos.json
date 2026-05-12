@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "titulo": "Conhecendo o Next.js 15",
+    "autor": "Rennaly Sousa",
+    "data": "2026-05-12",
+    "descricao": "Aprenda os principais recursos do Next.js 15.",
+    "conteudo": "O Next.js 15 trouxe melhorias importantes para performance, renderização e SEO."
+  },
+  {
+    "id": 2,
+    "titulo": "Como funciona o App Router",
+    "autor": "Rennaly Sousa",
+    "data": "2026-05-10",
+    "descricao": "Entenda o novo sistema de rotas do Next.js.",
+    "conteudo": "O App Router permite criar aplicações modernas utilizando Server Components."
+  },
+  {
+    "id": 3,
+    "titulo": "SEO Dinâmico no Next.js",
+    "autor": "Rennaly Sousa",
+    "data": "2026-05-08",
+    "descricao": "Veja como criar metadados dinâmicos.",
+    "conteudo": "Com generateMetadata podemos criar títulos e descrições diferentes para cada página."
+  }
+]
